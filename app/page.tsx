@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Particles from "react-tsparticles";
 
-export default function Page(): JSX.Element {
+export default function Page() {
 
   const fadeIn = {
     hidden: { opacity: 0, y: 40 },
